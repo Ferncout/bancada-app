@@ -1,0 +1,60 @@
+# Versões do Bancada
+
+O app instalado se atualiza sozinho. Os arquivos abaixo servem para instalar em um aparelho novo ou voltar a uma versão antiga.
+
+## 2.5.0 (23/12/2026)
+
+[Windows](https://github.com/Ferncout/bancada-app/raw/34aaae428c21fd5368caed7a09fb08c98553308e/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/34aaae428c21fd5368caed7a09fb08c98553308e/Bancada.apk)
+
+- O app se atualiza sozinho: baixa em segundo plano e entra na próxima abertura, sem clique e sem fechar o que está aberto. No Windows, o próprio programa também se troca.
+- Protoboards à vontade: acrescente pequenas, médias ou grandes, arraste com as peças e ligue uma na outra.
+- O painel de baixo da bancada minimiza, e o app lembra. Bancada em tela cheia pelo botão ou F11, e Esc sai.
+- Compilador placa por placa, com o tamanho de cada download e o que já está no computador. Dá para apagar uma placa só.
+- Crie e edite componentes em JSON. O erro mostra a linha, e o desenho acompanha o texto.
+- Ajustes em assuntos separados: tema automático, opções da bancada, atalhos, histórico de versões e seus dados.
+
+## 2.4.0 (23/12/2026)
+
+[Windows](https://github.com/Ferncout/bancada-app/raw/02322fcaa0925cd765abc337b27ed3fca6e89528/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/02322fcaa0925cd765abc337b27ed3fca6e89528/Bancada.apk)
+
+- Botão "?" em cada tela, aba, painel, simulador, calculadora e gráfico: o que é em palavras simples, para que serve, passo a passo e um exemplo. Funciona sem internet.
+- Corrigido: "Equação diferencial" e "Curto e proteção" podiam se misturar com as fichas de mesmo nome interno de outra matéria.
+
+## 2.3.0 (23/12/2026)
+
+[Windows](https://github.com/Ferncout/bancada-app/raw/99a734a22e858930407618293ba4225144d03b63/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/99a734a22e858930407618293ba4225144d03b63/Bancada.apk)
+
+- Aba JSON na Bancada: edite peças, valores e conexões em texto, como no Wokwi. O desenho acompanha, e o texto acompanha o desenho.
+- Um erro no texto mostra a linha e o motivo, e o circuito continua com a última versão certa.
+- Consulta de peças e pinos, com modelos para copiar.
+- Abre o diagram.json do Wokwi e avisa quais peças não têm equivalente.
+
+## 2.2.0 (23/12/2026)
+
+[Windows](https://github.com/Ferncout/bancada-app/raw/dbe18c0124c4d420664581b51b6be9387c34a05f/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/dbe18c0124c4d420664581b51b6be9387c34a05f/Bancada.apk)
+
+- Programas com pastas, como no PlatformIO: include, src, lib e platformio.ini, com abas no editor.
+- Crie, renomeie, mova e apague arquivos e pastas. Traga as suas bibliotecas para lib.
+- Abra projetos do PlatformIO e exporte os seus em .zip.
+- O editor completo também fica na aba Código do circuito: compilar, gravar na placa, porta COM, bibliotecas e serial, no mesmo programa que você simula.
+
+## 2.1.0 (23/12/2026)
+
+[Windows](https://github.com/Ferncout/bancada-app/raw/1aa11703015ffb12cf9b0b5eac5a7ece9925643c/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/1aa11703015ffb12cf9b0b5eac5a7ece9925643c/Bancada.apk)
+
+- Nova visualização Protoboard, com todos os componentes redesenhados. Puxe fios à mão: curvos, retos ou em ângulo reto, na cor que quiser.
+- 40 simuladores novos (84 no total), do 3º período às optativas.
+- Módulo LoRa Ebyte E220-900T30D, com a biblioteca LoRa_E220.h e um exemplo de duas placas conversando.
+- As placas trocam mensagens pela serial: Serial1, Serial2 e SoftwareSerial.
+- No Windows: editor com vários arquivos, bibliotecas suas, escolha da porta COM, compilar e gravar com o compilador do próprio app.
+
+## 2.0.0 (23/12/2026)
+
+[Windows](https://github.com/Ferncout/bancada-app/raw/634ce2ce82da6992e2ddb4562acc406aff2426c6/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/634ce2ce82da6992e2ddb4562acc406aff2426c6/Bancada.apk)
+
+- 44 simuladores interativos, em todas as matérias.
+- Bancada com 173 componentes, em visual realista ou diagrama.
+- Projetos: circuitos, medições, relatórios e tarefas no mesmo lugar.
+- Relatório guiado, com experimentos prontos, prévia e PDF.
+- Atualização pelo próprio app, que pode ser desligada.
+- Login opcional para ter os mesmos dados no computador e no celular.
