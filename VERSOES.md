@@ -2,6 +2,14 @@
 
 O app instalado se atualiza sozinho. Os arquivos abaixo servem para instalar em um aparelho novo ou voltar a uma versão antiga.
 
+## 2.6.0 (24/12/2026)
+
+[Windows](https://github.com/Ferncout/bancada-app/raw/036cc2e6be90b8871abf0ea25fe104123a01a812/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/036cc2e6be90b8871abf0ea25fe104123a01a812/Bancada.apk)
+
+- Relatório: etapa "Simulado x medido". O app simula o circuito, sobrepõe a medida do laboratório e calcula o erro ponto a ponto, com a incerteza do instrumento e a tolerância dos componentes.
+- As medidas entram por CSV do osciloscópio (Rigol, Tektronix e outros com colunas de tempo e tensão), coladas da planilha, anotadas à mão ou de um projeto. As curvas no tempo se alinham sozinhas.
+- Pistas da causa da diferença: deslocamento, escala, forma, ponta em ×10 e qual componente estaria fora do valor. Gráfico, tabelas e texto entram na prévia, no PDF, no LaTeX e no Markdown.
+
 ## 2.5.0 (23/12/2026)
 
 [Windows](https://github.com/Ferncout/bancada-app/raw/34aaae428c21fd5368caed7a09fb08c98553308e/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/34aaae428c21fd5368caed7a09fb08c98553308e/Bancada.apk)
