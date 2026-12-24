@@ -2,6 +2,13 @@
 
 O app instalado se atualiza sozinho. Os arquivos abaixo servem para instalar em um aparelho novo ou voltar a uma versão antiga.
 
+## 2.12.0 (24/12/2026)
+
+[Windows](https://github.com/Ferncout/bancada-app/raw/e00e87506d9e8407c19f8009cf393923a7705324/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/e00e87506d9e8407c19f8009cf393923a7705324/Bancada.apk)
+
+- Contas em LaTeX nos exercícios, nas calculadoras, nos simuladores, no relatório e na ajuda.
+- Teclado matemático nos campos de número e de equação, com fração, potência e raiz montadas na tela.
+
 ## 2.11.1 (24/12/2026)
 
 [Windows](https://github.com/Ferncout/bancada-app/raw/7bb93d6ff505e6c390638c93f326b56f23a85457/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/7bb93d6ff505e6c390638c93f326b56f23a85457/Bancada.apk)
