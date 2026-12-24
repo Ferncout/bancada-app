@@ -1,7 +1,13 @@
 # Cria as releases que faltam, com as notas e os instaladores de cada versão.
-# Só roda quando alguém clica em "Run workflow". Não muda os arquivos que o app usa para se atualizar.
+# Roda sozinho quando a lista de versões (VERSOES.md) muda, o último passo de cada publicação. Também dá para rodar em "Run workflow".
+# Não muda os arquivos que o app usa para se atualizar.
 name: Criar releases
-on: workflow_dispatch
+on:
+  push:
+    branches: [main]
+    paths: [VERSOES.md, .github/workflows/releases.yml]
+  workflow_dispatch:
+concurrency: releases
 permissions:
   contents: write
 jobs:
