@@ -2,6 +2,16 @@
 
 O app instalado se atualiza sozinho. Os arquivos abaixo servem para instalar em um aparelho novo ou voltar a uma versão antiga.
 
+## 2.10.0 (24/12/2026)
+
+[Windows](https://github.com/Ferncout/bancada-app/raw/748f9997fc782fd01327fe892590cc9ae4cb0424/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/748f9997fc782fd01327fe892590cc9ae4cb0424/Bancada.apk)
+
+- Tela Praticar: 124 exercícios em 41 matérias, com valores sorteados a cada vez, dicas e resolução passo a passo. Cada matéria do Início leva aos exercícios dela.
+- Modo prova: escolha as matérias, responda com o tempo correndo e veja a nota no fim.
+- Caça ao defeito: 19 circuitos com uma peça estragada. Meça, descubra qual é e diga o que ela tem.
+- Progresso guardado no aparelho e, para quem entra com a conta, sincronizado.
+- Correção: a corrente mostrada em diodos e zeners saía maior do que a real em alguns circuitos.
+
 ## 2.9.0 (24/12/2026)
 
 [Windows](https://github.com/Ferncout/bancada-app/raw/1cd45b0d0ded8bdc8d4d84e63794324e2bf178f9/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/1cd45b0d0ded8bdc8d4d84e63794324e2bf178f9/Bancada.apk)
