@@ -2,6 +2,18 @@
 
 O app instalado se atualiza sozinho. Os arquivos abaixo servem para instalar em um aparelho novo ou voltar a uma versão antiga.
 
+## 2.14.0 (24/12/2026)
+
+[Windows](https://github.com/Ferncout/bancada-app/raw/633d0ff1f4fa374b0ef606ecc04ff7828315261d/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/633d0ff1f4fa374b0ef606ecc04ff7828315261d/Bancada.apk)
+
+- Kit 8086: nova placa com 8255, 8253, 8259 e 8250, tela de texto e teclado. O assembly aceita a sintaxe do emu8086 e do NASM.
+- Assembly também nos Arduinos e em todos os ESPs. No "Novo código", escolha C++, MicroPython ou Assembly.
+- Aba Registradores em todas as placas: processador, flags, memória, pilha, periféricos e variáveis mudando durante o programa. Toque em um valor ou em um bit para mudar.
+- Passo a passo, pontos de parada e animação, em assembly, C++ e MicroPython.
+- Uno, Nano e Mega rodam `.hex`, com o programa desmontado ao lado. No Windows, "Simular o compilado" roda no circuito o que o compilador gerou.
+- `machine.mem32`, `mem16` e `mem8` do MicroPython leem e escrevem os registradores.
+- Em C++ e Python os registradores do processador do ESP não aparecem, porque o programa é interpretado. O pé da aba diz o que é real e o que é aproximado.
+
 ## 2.13.0 (24/12/2026)
 
 [Windows](https://github.com/Ferncout/bancada-app/raw/baf5e80324543570c3697b69a7ce6bd2ab20d383/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/baf5e80324543570c3697b69a7ce6bd2ab20d383/Bancada.apk)
