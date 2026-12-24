@@ -2,6 +2,13 @@
 
 O app instalado se atualiza sozinho. Os arquivos abaixo servem para instalar em um aparelho novo ou voltar a uma versão antiga.
 
+## 2.9.0 (24/12/2026)
+
+[Windows](https://github.com/Ferncout/bancada-app/raw/1cd45b0d0ded8bdc8d4d84e63794324e2bf178f9/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/1cd45b0d0ded8bdc8d4d84e63794324e2bf178f9/Bancada.apk)
+
+- Início novo no computador: recentes no alto e as matérias do período em uma fila, cada uma com seu desenho.
+- Celular redesenhado: último circuito no alto, tela Explorar com busca, simuladores com o desenho fixo e abas, e barra da Bancada embaixo, perto do polegar.
+
 ## 2.8.0 (24/12/2026)
 
 [Windows](https://github.com/Ferncout/bancada-app/raw/5e9956c81b8be28d71d148bd35941217815e42c6/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/5e9956c81b8be28d71d148bd35941217815e42c6/Bancada.apk)
