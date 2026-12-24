@@ -2,6 +2,12 @@
 
 O app instalado se atualiza sozinho. Os arquivos abaixo servem para instalar em um aparelho novo ou voltar a uma versão antiga.
 
+## 2.11.1 (24/12/2026)
+
+[Windows](https://github.com/Ferncout/bancada-app/raw/7bb93d6ff505e6c390638c93f326b56f23a85457/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/7bb93d6ff505e6c390638c93f326b56f23a85457/Bancada.apk)
+
+- Bode: equações mais legíveis no celular e rótulos dos cortes mais claros.
+
 ## 2.11.0 (24/12/2026)
 
 [Windows](https://github.com/Ferncout/bancada-app/raw/f863fabc7fd650268cebfc169d93025ea4dcb61e/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/f863fabc7fd650268cebfc169d93025ea4dcb61e/Bancada.apk)
