@@ -2,6 +2,17 @@
 
 O app instalado se atualiza sozinho. Os arquivos abaixo servem para instalar em um aparelho novo ou voltar a uma versão antiga.
 
+## 2.11.0 (24/12/2026)
+
+[Windows](https://github.com/Ferncout/bancada-app/raw/f863fabc7fd650268cebfc169d93025ea4dcb61e/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/f863fabc7fd650268cebfc169d93025ea4dcb61e/Bancada.apk)
+
+- Tela Python: escreva e rode programas em Python dentro do app, com câmera e visão computacional (OpenCV e MediaPipe, para mãos, gestos, corpo, rosto e objetos). As imagens não saem do aparelho.
+- Python com a placa: converse pela serial com um circuito da Bancada ou, no Windows, com a placa ligada pela USB.
+- O Python e as bibliotecas são baixados uma vez, dentro do app, e depois funcionam sem internet.
+- Bode completo: H(s), frequências de corte, ressonância, margens, curva de cada termo, traçado passo a passo e tabela. Na Bancada, H(s) sai do circuito montado.
+- Equações do Bode em LaTeX, com botão de copiar.
+- No Android, esta versão pede uma confirmação para instalar, por causa da permissão da câmera.
+
 ## 2.10.0 (24/12/2026)
 
 [Windows](https://github.com/Ferncout/bancada-app/raw/748f9997fc782fd01327fe892590cc9ae4cb0424/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/748f9997fc782fd01327fe892590cc9ae4cb0424/Bancada.apk)
