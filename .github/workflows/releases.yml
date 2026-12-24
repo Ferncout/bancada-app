@@ -16,15 +16,18 @@ jobs:
           set -euo pipefail
           git clone -q "https://github.com/$GH_REPO.git" app
           cd app
-          ultima=$(git tag -l 'v*' | sort -V | tail -1)
-          for t in $(git tag -l 'v*' | sort -V); do
+          # cada versão é o commit "Bancada X.Y.Z"
+          git log --format='%H %s' | grep -E '^[0-9a-f]+ Bancada [0-9]+\.[0-9]+\.[0-9]+$' | awk '{print $3, $1}' | sort -V > ../versoes.txt
+          ultima=v$(tail -1 ../versoes.txt | cut -d' ' -f1)
+          while read -r v c; do
+            t=v$v
             if gh release view "$t" >/dev/null 2>&1; then echo "$t já existe"; continue; fi
-            v=${t#v}
+            gh api "repos/$GH_REPO/git/ref/tags/$t" >/dev/null 2>&1 || gh api "repos/$GH_REPO/git/refs" -f ref="refs/tags/$t" -f sha="$c" >/dev/null
             awk -v v="$v" '/^## /{f=($2==v);next} f && !/^\[Windows\]/' VERSOES.md > ../notas.md
             rm -rf ../arq; mkdir ../arq
-            git show "$t:Bancada.exe" > ../arq/Bancada.exe
-            git show "$t:Bancada.apk" > ../arq/Bancada.apk
+            git show "$c:Bancada.exe" > ../arq/Bancada.exe
+            git show "$c:Bancada.apk" > ../arq/Bancada.apk
             final=false; [ "$t" = "$ultima" ] && final=true
             gh release create "$t" --verify-tag --title "Bancada $v" --notes-file ../notas.md --latest=$final ../arq/Bancada.exe ../arq/Bancada.apk
             echo "$t criada"
-          done
+          done < ../versoes.txt
