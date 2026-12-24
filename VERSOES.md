@@ -2,6 +2,14 @@
 
 O app instalado se atualiza sozinho. Os arquivos abaixo servem para instalar em um aparelho novo ou voltar a uma versão antiga.
 
+## 2.8.0 (24/12/2026)
+
+[Windows](https://github.com/Ferncout/bancada-app/raw/5e9956c81b8be28d71d148bd35941217815e42c6/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/5e9956c81b8be28d71d148bd35941217815e42c6/Bancada.apk)
+
+- Tela Placa: transforme o circuito da Bancada em uma placa de circuito impresso. Posicione as peças e faça as trilhas à mão ou no automático.
+- Conferência de erros da placa e lista de compras, sem preços.
+- Exportação em Gerber, em KiCad e em desenho no tamanho real, para fazer a placa em casa. O app avisa quais medidas conferir na peça antes de fabricar.
+
 ## 2.7.0 (24/12/2026)
 
 [Windows](https://github.com/Ferncout/bancada-app/raw/0143288635221238817101624f712353c4044e47/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/0143288635221238817101624f712353c4044e47/Bancada.apk)
