@@ -2,6 +2,17 @@
 
 O app instalado se atualiza sozinho. Os arquivos abaixo servem para instalar em um aparelho novo ou voltar a uma versão antiga.
 
+## 2.13.0 (24/12/2026)
+
+[Windows](https://github.com/Ferncout/bancada-app/raw/baf5e80324543570c3697b69a7ce6bd2ab20d383/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/baf5e80324543570c3697b69a7ce6bd2ab20d383/Bancada.apk)
+
+- MicroPython: programe o ESP32 e o ESP8266 em Python. Ao criar um código, escolha C++ ou MicroPython.
+- Os programas .py rodam no circuito simulado: pinos, PWM, ADC, I²C, SPI, serial, interrupções, timers, asyncio, Wi-Fi, NeoPixel, DHT, DS18B20 e arquivos. Os erros são explicados em português, com a linha.
+- No Windows, o app instala o MicroPython na placa e envia os programas pelo USB, sem instalar mais nada.
+- Bibliotecas em Python para LCD I²C, OLED, HC-SR04, servo, MPU6050 e BMP280, e dois circuitos prontos.
+- Serial com "Parar programa" e "Rodar de novo", e o sinal >>> para testar comandos.
+- A gravação do MicroPython ainda não foi testada em uma placa de verdade.
+
 ## 2.12.0 (24/12/2026)
 
 [Windows](https://github.com/Ferncout/bancada-app/raw/e00e87506d9e8407c19f8009cf393923a7705324/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/e00e87506d9e8407c19f8009cf393923a7705324/Bancada.apk)
