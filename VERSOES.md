@@ -2,6 +2,17 @@
 
 O app instalado se atualiza sozinho. Os arquivos abaixo servem para instalar em um aparelho novo ou voltar a uma versão antiga.
 
+## 2.15.0 (25/12/2026)
+
+[Windows](https://github.com/Ferncout/bancada-app/raw/83747d665b887df6fdf50b6a0ace56bead1b5f0a/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/83747d665b887df6fdf50b6a0ace56bead1b5f0a/Bancada.apk)
+
+- Registradores da placa de verdade pelo cabo USB, no Windows: na aba Registradores, escolha "Placa no USB", ou abra "Registradores" na tela Código.
+- ESP32-S3, pelo conector USB: pausar, passo por linha ou por instrução, dois pontos de parada, chamadas, processador dos dois núcleos, periféricos, memória e variáveis, para ver e mudar.
+- ESP32 DevKit V1: periféricos, memória e variáveis ao vivo, com o programa rodando.
+- O app não escreve nos fusíveis do chip nem no controle da memória do programa.
+- Baixar uma placa ESP32 traz só os arquivos do chip dela. Antes vinha mais de 1 GB de outros chips.
+- Pede o programa novo do Windows (parte nativa 7). Ainda não foi testado em uma placa de verdade.
+
 ## 2.14.0 (24/12/2026)
 
 [Windows](https://github.com/Ferncout/bancada-app/raw/633d0ff1f4fa374b0ef606ecc04ff7828315261d/Bancada.exe) · [Android](https://github.com/Ferncout/bancada-app/raw/633d0ff1f4fa374b0ef606ecc04ff7828315261d/Bancada.apk)
